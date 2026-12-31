@@ -1,0 +1,12 @@
+feature,importance_mean,importance_std
+sqft_living,0.451520,0.005244
+zipcode,0.397212,0.010342
+grade,0.091529,0.003934
+waterfront,0.050390,0.000855
+view,0.021866,0.001210
+yr_built,0.010953,0.000454
+bedrooms,0.010481,0.000713
+bathrooms,0.003749,0.000441
+condition,0.001660,0.000447
+sqft_lot,0.000798,0.000404
+floors,0.000105,0.000195

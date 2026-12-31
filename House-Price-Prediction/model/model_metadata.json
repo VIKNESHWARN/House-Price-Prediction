@@ -1,0 +1,39 @@
+{
+  "sklearn_version": "1.7.0",
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.2.3",
+  "dataset_sha256": "91307dc539a9098d25322788e487fe460780e4b37405037f264aeef5fcd61f55",
+  "features": [
+    "bedrooms",
+    "bathrooms",
+    "sqft_living",
+    "sqft_lot",
+    "floors",
+    "waterfront",
+    "view",
+    "condition",
+    "grade",
+    "yr_built",
+    "zipcode"
+  ],
+  "metrics": {
+    "raw_rows": 21613,
+    "raw_missing_cells": 0,
+    "duplicate_rows_removed": 0,
+    "invalid_rows_removed": 17,
+    "clean_rows": 21596,
+    "remaining_missing_feature_cells": 0,
+    "unique_properties": 21419,
+    "train_rows": 17278,
+    "test_rows": 4318,
+    "train_unique_properties": 17135,
+    "test_unique_properties": 4284,
+    "mae": 98787.30686257976,
+    "rmse": 165089.09197355655,
+    "r2": 0.796356210674265,
+    "median_baseline_mae": 221863.7857804539,
+    "median_absolute_error": 66574.44191941127,
+    "nonpositive_test_predictions": 11,
+    "scikit_learn_version": "1.7.0"
+  }
+}

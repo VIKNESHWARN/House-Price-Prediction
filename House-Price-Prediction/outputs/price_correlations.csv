@@ -1,0 +1,11 @@
+,pearson_correlation_with_price
+sqft_living,0.70192
+grade,0.66794
+bathrooms,0.52591
+view,0.39732
+bedrooms,0.31597
+waterfront,0.26644
+floors,0.25683
+sqft_lot,0.08988
+yr_built,0.05399
+condition,0.03600
